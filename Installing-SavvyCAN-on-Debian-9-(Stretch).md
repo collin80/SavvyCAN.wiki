@@ -32,7 +32,8 @@ Download the latest branch of SavvyCAN from Github
 
 `#git clone https://github.com/collin80/SavvyCAN.git`
 
-Change into the new source directory #cd SavvyCAN
+Change into the new source directory 
+`#cd SavvyCAN`
 
 Run the qmake command from the latest downloaded version
 `#/opt/Qt5.9.2/5.9.2/gcc_64/bin/qmake`
