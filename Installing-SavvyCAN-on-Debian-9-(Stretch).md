@@ -1,11 +1,15 @@
-Install SavvyCAN on Debian 9 (Stretch)
+### Install SavvyCAN on Debian 9 (Stretch)
 
-First we get upgrade to the latest Qt5 package
+First we upgrade to the latest Qt5 package
 
 `#sudo apt update `
+
 `#sudo apt upgrade `
+
 `#sudo apt install qtbase5-dev `
+
 `#sudo apt install qt5-default`
+
 
 Download a Qt version (> 5.8) with serialport and serialusb support
 
@@ -26,23 +30,23 @@ Verify the installed version
 
 Download the latest branch of SavvyCAN from Github
 
-#git clone https://github.com/collin80/SavvyCAN.git
+`#git clone https://github.com/collin80/SavvyCAN.git`
 
 Change into the new source directory #cd SavvyCAN
 
 Run the qmake command from the latest downloaded version
-#/opt/Qt5.9.2/5.9.2/gcc_64/bin/qmake
+`#/opt/Qt5.9.2/5.9.2/gcc_64/bin/qmake`
 
 A new stash file is created Now run the 'make' command 
-#make
+`#make`
 
 If everything works out well it will compile without error.
 
 Create the install script to install the binaries and create a desktop link 
-#make install
+`#make install`
 
 AND run the install script to actually install it...
-./install
+`#./install`
 
 When everything is ok just click on the newly created SavvyCAN link/icon, confirm its an executable and run SavvyCAN
 
