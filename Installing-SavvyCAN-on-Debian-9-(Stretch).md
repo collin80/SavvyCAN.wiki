@@ -11,7 +11,7 @@ First we upgrade to the latest Qt5 package
 `#sudo apt install qt5-default`
 
 
-Download a Qt version (> 5.8) with serialport and serialusb support
+Download a Qt version (> 5.8) with serialport and serialbus support
 
 `#wget http://download.qt.io/official_releases/qt/5.9/5.9.2/qt-opensource-linux-x64-5.9.2.run`
 
@@ -22,7 +22,7 @@ Make the downloaded file executable
 Run the install program either as sudo or regular user 
 `#sudo ./qt-opensource-linux-x64-5.9.2.run`
 
-A new Window will open and press Enter, then fill in your existing Qt account info to start the process. If you dont have a Qt account just create one. Press Next on the default installation directory /opt/Qt5.9.2 Select component ('Desktop gcc 64-bit' and 'Sources') and press Next Accept the license agreement and press Install and press Finish when done. It takes a while to install all of the files so just wait until it is finished.
+A new Window will open and press Enter, then fill in your existing Qt account info to start the process. If you don't have a Qt account, you can create one or simply Skip this page. Press Next on the default installation directory /opt/Qt5.9.2 Select component ('Desktop gcc 64-bit' and 'Sources') and press Next. Accept the license agreement and press Install and press Finish when done. It takes a while to install all of the files so just wait until it is finished.
 
 Verify the installed version
 
@@ -38,7 +38,7 @@ Change into the new source directory
 Run the qmake command from the latest downloaded version
 `#/opt/Qt5.9.2/5.9.2/gcc_64/bin/qmake`
 
-A new stash file is created Now run the 'make' command 
+A new stash file is created. Now run the 'make' command 
 `#make`
 
 If everything works out well it will compile without error.
