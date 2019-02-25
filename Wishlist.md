@@ -25,3 +25,10 @@ A lot of people would rather the scripting interface in SavvyCAN be python, not 
 
 Flowview Jump To Frame:
 Maybe add a text box on the Flowview window that allows for jumping to a specific frame. However, this is complicated by the fact that Flow View uses a different numbering scheme than the main window. In Flow View frame numbers are segregated by ID so jumping to 2000 should do what? Probably jump to the 2000th frame with the current ID. It must be made clear that this is the case.
+
+Auto generate a virtual bus if none exists:
+If you try to send frames in SavvyCAN without any hardware installed and no connections creating
+a bus then nothing happens. You have to create a virtual bus to have it "send" frames. 
+This is not super obvious. It only affects people trying to fake sending frames without a bus 
+which is probably not a lot of people. So, if 0 buses are set up and someone tries to send automatically
+setup a serialbus VirtualCAN interface and use it. Or, just plain let the sending happen anyway in program but obviously it won't go anywhere. 
