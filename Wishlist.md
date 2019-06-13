@@ -29,3 +29,9 @@ Maybe add a text box on the Flowview window that allows for jumping to a specifi
 Save last visited directory for `QFileDialog`:
 For logfiles, filter definitions, and DBCs, it'd be nice if the last used location was stored in `SavvyCAN.ini`.
 
+Save configuration as Project:
+Similar to workspaces in IDEs, it'd be nice to be able to save a subset of `SavvyCAN.ini` as a project.  This may include:
+- currently loaded DBCs
+- settings for connected devices
+- currently configured frame filters
+
