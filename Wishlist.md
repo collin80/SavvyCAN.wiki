@@ -26,9 +26,6 @@ A lot of people would rather the scripting interface in SavvyCAN be python, not 
 Flowview Jump To Frame:
 Maybe add a text box on the Flowview window that allows for jumping to a specific frame. However, this is complicated by the fact that Flow View uses a different numbering scheme than the main window. In Flow View frame numbers are segregated by ID so jumping to 2000 should do what? Probably jump to the 2000th frame with the current ID. It must be made clear that this is the case.
 
-Save last visited directory for `QFileDialog`:
-For logfiles, filter definitions, and DBCs, it'd be nice if the last used location was stored in `SavvyCAN.ini`.
-
 Save configuration as Project:
 Similar to workspaces in IDEs, it'd be nice to be able to save a subset of `SavvyCAN.ini` as a project.  This may include:
 - currently loaded DBCs
