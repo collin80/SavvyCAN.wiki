@@ -32,3 +32,5 @@ Similar to workspaces in IDEs, it'd be nice to be able to save a subset of `Savv
 - settings for connected devices
 - currently configured frame filters
 
+Support changing the frame ID for records in the frame sender window. Currently the modification field can be used to change the data bytes but not the ID. But, there are valid reasons to want to change the ID too. For instance, perhaps you want to try the same data but scan through IDs to see which one responds to that data. This also leads to another thought that perhaps the Fuzzing window should allow direct entry of the value for each data byte instead of requiring people to try to figure it out by clicking the 8x8 grid cells.
+
