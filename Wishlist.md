@@ -12,8 +12,11 @@ QT has support for creating an installer that can then also update the program w
 DBC Cyclic Messages:
 Add attribute to DBC messages for whether a message is cyclic and if so the interval. This could just be "useful information" or it could be used somewhere for, say, an ECU simulator. If the range and interval are defined then it'd be possible to make a somewhat generic simulator that could generate signals that conform to the criteria, along with things like how much it should vary and how quickly.
 
-Allow ISO-TP frames for DBC and Graphing:
-The program should allow people to lay out signals within ISO-TP formatted messages. Currently it isn't possible to really define a graph or DBC signal in terms of an ISO-TP message.
+Allow ISO-TP frames for DBC, Graphing, sniffing etc:
+The program should allow people to lay out signals within ISO-TP formatted messages. Currently it isn't possible to really define a graph or DBC signal in terms of an ISO-TP message. Should be implemented for all features.
+
+Possibility to save ISO-TP logs when they are combined:
+Today its possible to use ISO-TP decoder to view multiframe data. But it should also be possible to save the combined data as a logfile. 
 
 Also, other higher level protocols like J1939 and CANOpen should eventually be supported as a source for signals and graphs. So, a generic approach is best. It's already possible to mark a DBC file as having J1939 signals. This slightly changes the way signal matching works but doesn't add support (yet) for longer multi-frame messages.
 
